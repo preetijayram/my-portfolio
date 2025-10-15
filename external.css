@@ -1,0 +1,164 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f4f4f4;
+    color: #2c3e50;
+    padding: 40px 20px;
+}
+
+/* Container */
+.portfolio-container {
+    max-width: 960px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+header h1:last-of-type {
+    font-weight: 700;
+    color: #1abc9c;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+}
+
+/* Section Titles */
+h2 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #1abc9c;
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+/* Content & Boxes */
+.content-box, .education-box {
+    background: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 6px solid #1abc9c;
+    transition: transform 0.2s ease;
+}
+
+.content-box:hover,
+.education-box:hover {
+    transform: translateY(-3px);
+}
+
+/* Projects */
+#projects h3 {
+    font-size: 1.3rem;
+    color: #16a085;
+    margin-bottom: 8px;
+}
+
+/* Skills */
+#technical-skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+}
+
+#technical-skills li {
+    background: #d1f2eb;
+    color: #1e8449;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+#technical-skills li:hover {
+    background: #a9dfbf;
+    transform: scale(1.05);
+}
+
+/* Contact Icons */
+#contact-links .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 15px;
+}
+
+#contact-links img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    border: 2px solid #ccc;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+#contact-links img:hover {
+    transform: scale(1.15);
+    border-color: #1abc9c;
+}
+
+/* Links */
+a {
+    color: #1abc9c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .portfolio-container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    #technical-skills ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #contact-links .social-icons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
